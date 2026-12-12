@@ -1,0 +1,128 @@
+{
+  "client/public/observatory/lens-0.webp": {
+    "before": null,
+    "after": "0b84d81e28ccb1f09fdb08eda956964bbac4f1721bc384eae855d54b53341c7c"
+  },
+  "client/public/observatory/lens-1.webp": {
+    "before": null,
+    "after": "5da14135697f041b5f1004061e940d440b49e237cb3530ef42ecb6c98833f2d6"
+  },
+  "client/public/observatory/lens-2.webp": {
+    "before": null,
+    "after": "f45b94254a6d1d64e72208bb69a1ff23bf283d12b452ab8d7269173c48f77ef5"
+  },
+  "client/public/observatory/lens-3.webp": {
+    "before": null,
+    "after": "5efbd5b30d7f7d6e516098c898711fc950f0fd353e7a355f549df8ca26847bd3"
+  },
+  "client/public/observatory/moon.webp": {
+    "before": null,
+    "after": "0bec96a85ac5169880025f0996fe8342cd1ac46cef3fb67a0b4cc8d373e912d4"
+  },
+  "client/src/components/Atlas.css": {
+    "before": null,
+    "after": "2807df1d2008a1fc0d9ed5ad77262135087420e8a4f8ff4238777b9a1ed4705f"
+  },
+  "client/src/components/GuardianNavigation.tsx": {
+    "before": "092211045193f5bb55072490359eab253aeca1c1d5ca3e8431dc60b093f51ad0",
+    "after": "7b7f5bfe5b4d318097c69d531b9fdea1f84d507c8894d71cc928ac338d43e879"
+  },
+  "client/src/components/NatalProfileBuilder.tsx": {
+    "before": "5017c07553b956056ec6fbd8fb8f107948f398a89d7bd8a194e22b72c94185b1",
+    "after": "c9b9fd0b701b522290eccbfe017932f253a5401ab9913029f138bd39068d6d49",
+    "changes": [
+      [
+        "              Identity &amp; Birth Coordinates\n",
+        "              Birth details\n"
+      ],
+      [
+        "            <div className=\"text-[11px] text-slate-400\">Exact time &amp; space anchor</div>\n",
+        "            <div className=\"text-[11px] text-slate-400\">Time and place</div>\n"
+      ],
+      [
+        "              Cosmic Focus &amp; Horizon\n",
+        "              Focus\n"
+      ],
+      [
+        "            <div className=\"text-[11px] text-slate-400\">Primary inquiry</div>\n",
+        "            <div className=\"text-[11px] text-slate-400\">Your question</div>\n"
+      ],
+      [
+        "              <span>Your Name or Cosmic Moniker</span>\n",
+        "              <span>Name or nickname</span>\n"
+      ],
+      [
+        "              <span>{isSearchingCity ? \"Verifying birth city\u2026\" : \"Next: Cosmic Focus\"}</span>\n",
+        "              <span>{isSearchingCity ? \"Verifying birth city\u2026\" : \"Choose your focus\"}</span>\n"
+      ],
+      [
+        "    <div className=\"relative mb-10 rounded-2xl border border-fuchsia-300/20 bg-[#140E24]/92 p-6 shadow-xl sm:p-8\">\n",
+        "    <div className=\"atlas-onboarding relative mb-10 rounded-2xl border border-fuchsia-300/20 bg-[#140E24]/92 p-6 shadow-xl sm:p-8\">\n"
+      ],
+      [
+        "              Profile Onboarding\n",
+        "              The Absolute \u00b7 Profile\n"
+      ],
+      [
+        "              Create Your Celestial Natal Profile\n",
+        "              Create your birth profile\n"
+      ],
+      [
+        "              Before calculating your layered Celestial Blueprint, Synastry, or Master Interpreter readings, anchor the engine to your exact birth coordinates.\n",
+        "              Enter your birth date, time and city. If you don\u2019t know the time, choose \u201cTime unknown.\u201d\n"
+      ]
+    ]
+  },
+  "client/src/components/PrimaryProfileNavigation.tsx": {
+    "before": "60a841e28abbf9c499a63c832f5b361342b425453eed2c8980a849ccd895634c",
+    "after": "83a7f5b0f57b3417ec8c666d2d4f26e39b31d5e47fe88454c7285f5ec78e77fb"
+  },
+  "client/src/components/ProfileChartScreen.tsx": {
+    "before": "7999d057676b7cf5e3507354f65f3df2f7964d5acbb857db21c48dc088ee8d04",
+    "after": "92ae91eb95060985417b006e7060dbb67f4fdef5e04a83c0804bd64b23431a70",
+    "changes": [
+      [
+        "        <div className=\"flex flex-col justify-between gap-4 border-b border-fuchsia-300/15 pb-5 sm:flex-row sm:items-end\">\n",
+        "        <div className=\"atlas-banner atlas-chart flex flex-col justify-between gap-4 border-b border-fuchsia-300/15 pb-5 sm:flex-row sm:items-end\">\n"
+      ]
+    ]
+  },
+  "client/src/components/ProfileHomeScreen.tsx": {
+    "before": "ebc65f5ec0592bfc76b29cd157a077ac905b5633c140341f0c137af7ba8cbb64",
+    "after": "e0837371febf137dac983729fc5b7c933972bd68f0a60f6f19b001f0757cddc0"
+  },
+  "client/src/components/ProfileReadingScreen.tsx": {
+    "before": "faa0418b849348e8f4a7d2fa861979d1aeb0bcb0fbca2203fa22f30d45b66e21",
+    "after": "217e7b93dad6ea52326b74d20078df476b6011db16e29ab194f6811a4325b108",
+    "changes": [
+      [
+        "      <header className=\"space-y-1.5 border-b border-fuchsia-300/15 pb-5\">\n",
+        "      <header className=\"atlas-banner atlas-reading space-y-1.5 border-b border-fuchsia-300/15 pb-5\">\n"
+      ]
+    ]
+  },
+  "client/src/pages/EnergyPage.tsx": {
+    "before": "51f71d92323b7755c4d0143e25944d9f1f5d3856fbc43619e569786a82496637",
+    "after": "7153ee354dcf8de8068dc00556ecc0c3275c891ecbd6577253ee6c9a45aa00eb",
+    "changes": [
+      [
+        "        <div className=\"flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-fuchsia-300/15 pb-4\">\n",
+        "        <div className=\"atlas-banner atlas-energy flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-fuchsia-300/15 pb-4\">\n"
+      ]
+    ]
+  },
+  "client/src/pages/ExplorePage.tsx": {
+    "before": "3febf3ced5d895cbde22f6f20e069bb86a0d36b24a68f1d3f0e01f65ae22a894",
+    "after": "8193ccc18eb8ee0e54dbf9a09bd71f2cc3fec76559494fd9eaf3e895c9528d7b"
+  },
+  "client/src/pages/HoraryPage.tsx": {
+    "before": "03c54bb1d376488c77d062a1893799045b7aaeb4251922d1d6cabec41c7621f3",
+    "after": "cee4d572e52d5c15ff20a8515fa6a2f54f35b380d6ddcf9e25af0bc93ec4c46c",
+    "changes": [
+      [
+        "        <header className=\"mb-7 space-y-2 border-b border-fuchsia-300/15 pb-6\">\n",
+        "        <header className=\"atlas-banner atlas-horary mb-7 space-y-2 border-b border-fuchsia-300/15 pb-6\">\n"
+      ]
+    ]
+  }
+}
