@@ -1,3 +1,4 @@
+import { DivineMirrorPanel } from "./DivineMirrorPanel";
 import { SystematicDeconstruction } from "./SystematicDeconstruction";
 import { ChartMethodOutcomes } from "./ChartMethodOutcomes";
 import { MasterSynthesizerPanel } from "./MasterSynthesizerPanel";
@@ -264,6 +265,8 @@ export function ProfileChartScreen({
 
       {/* Complete Planetary Placements Table Directly Underneath */}
       <CompletePlacementsTable chart={chart} />
+
+      {chart.readingScope !== "transit" && <DivineMirrorPanel chart={chart} />}
 
       <SystematicDeconstruction chart={chart} mode="natal" onInterpretBody={setInterpretBody} />
 
